@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0b">
+<meta name="description" content="Tropa do Egito — Euforia RP. Disciplina, lealdade e organização.">
+<title>TROPA DO EGITO — Euforia RP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090a;--surface:#111315;--surface2:#17191b;--gold:#c69a48;--gold2:#f0d18b;--cream:#f2eadb;--muted:#aaa49a;--line:#ffffff14;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 0%,#6e4b1b20,transparent 48%),linear-gradient(90deg,transparent 49.9%,#ffffff03 50%,transparent 50.1%)}
+.wrap{width:min(var(--max),91%);margin:auto}
+header{height:78px;position:sticky;top:0;z-index:30;background:#090a0bea;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:12px}.logo-mark{height:42px;width:42px;border:1px solid #b88b3d88;display:grid;place-items:center;color:var(--gold2);font-size:21px;transform:rotate(45deg);border-radius:5px}.logo-mark span{transform:rotate(-45deg)}.logo-copy{font-family:Cinzel,serif;font-weight:800;letter-spacing:1.5px;font-size:14px;line-height:1.25}.logo-copy small{display:block;font:700 9px Manrope,sans-serif;letter-spacing:3px;color:var(--gold);margin-top:4px}
+nav{display:flex;align-items:center;gap:30px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#c5beb1}nav a{transition:.2s}nav a:hover{color:var(--gold2)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid var(--gold);font-size:11px;letter-spacing:1.4px;font-weight:900;text-transform:uppercase;transition:.25s}.nav-cta{color:var(--gold2)}.btn.gold{background:linear-gradient(135deg,#e4c27b,#b8893c);color:#17120a;border:0}.btn.ghost{border-color:#ffffff35;background:#ffffff08;color:var(--cream)}.btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 10px 30px #c69a4825}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--cream);padding:8px 12px}
+.hero{min-height:680px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#08090a 4%,#08090ac9 48%,#08090a55 100%),url('https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=2200&q=85') center 43%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),transparent 22%,transparent 78%,#08090a80);pointer-events:none}
+.hero-inner{position:relative;z-index:1;padding:100px 0 120px;max-width:720px}
+.overline{display:flex;align-items:center;gap:13px;color:var(--gold2);font-size:10px;letter-spacing:4px;font-weight:900;text-transform:uppercase}.overline:before{content:"";width:42px;height:1px;background:var(--gold)}
+.hero h1{font:600 clamp(48px,8vw,92px)/.99 Cinzel,serif;letter-spacing:-2px;margin:27px 0 20px;text-shadow:0 5px 35px #000}.hero h1 span{display:block;color:var(--gold2);font-weight:800}.hero p{font-size:15px;color:#d0c8b9;max-width:510px;margin:0 0 32px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-bottom{position:absolute;z-index:2;bottom:25px;left:0;right:0;display:flex;justify-content:space-between;align-items:center;color:#b9ad98;font-size:9px;letter-spacing:2.5px;text-transform:uppercase}.hero-bottom strong{color:var(--gold2)}
+.section{padding:100px 0;position:relative}.section.alt{background:linear-gradient(180deg,#0c0d0e,#101112 50%,#0c0d0e);border-block:1px solid var(--line)}
+.section-title{text-align:center;margin:0 auto 48px;max-width:650px}.section-title .mini{font-size:9px;letter-spacing:4px;color:var(--gold);font-weight:900;text-transform:uppercase}.section-title h2{font:600 clamp(30px,5vw,47px)/1.15 Cinzel,serif;margin:12px 0;color:var(--cream)}.section-title h2 span{color:var(--gold2)}.section-title p{color:var(--muted);font-size:13px;margin:0}
+.rule-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.rule{background:linear-gradient(120deg,#17191a,#101213);border:1px solid var(--line);padding:23px 25px;position:relative;overflow:hidden;transition:.25s}.rule:after{content:attr(data-num);position:absolute;right:16px;top:1px;font:800 56px Cinzel,serif;color:#c69a480d}.rule:hover{border-color:#c69a4866;transform:translateY(-3px)}.rule h3{position:relative;margin:0 0 11px;font:700 14px Cinzel,serif;letter-spacing:1px;color:var(--gold2)}.rule ul{position:relative;margin:0;padding-left:17px;color:#c1bbb0;font-size:12px}.rule li{padding:3px 0}.rule li::marker{color:var(--gold)}
+.penalties{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(100deg,#241d12,#141414);border-color:#8d6b344a}.penalties h3{margin:0}.penalty-tags{display:flex;gap:8px;flex-wrap:wrap}.penalty-tags span{border:1px solid #9e793b70;padding:7px 11px;color:var(--gold2);font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+.motto{margin-top:35px;text-align:center;color:#827b70;font-size:10px;letter-spacing:4px;font-weight:800}.motto b{color:var(--gold2);font-weight:800}
+.discord-panel{position:relative;overflow:hidden;padding:58px 25px;text-align:center;border:1px solid #b58a465c;background:radial-gradient(ellipse at 50% 0%,#bd8d3a20,transparent 65%),linear-gradient(130deg,#17130d,#111315 70%)}.discord-panel:before,.discord-panel:after{content:"✧";position:absolute;color:#c69a4838;font-size:100px;top:4px}.discord-panel:before{left:5%}.discord-panel:after{right:5%}.discord-panel .symbol{font-size:32px;color:var(--gold2)}.discord-panel h2{font:600 clamp(26px,4vw,40px) Cinzel,serif;margin:7px 0}.discord-panel p{color:var(--muted);font-size:13px;max-width:550px;margin:0 auto 24px}
+.creator-grid,.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.creator{padding:23px;background:var(--surface);border:1px solid var(--line);position:relative}.creator-top{display:flex;align-items:center;gap:13px;margin-bottom:18px}.creator-icon{width:45px;height:45px;display:grid;place-items:center;border:1px solid #b58a465c;color:var(--gold2);font-size:18px}.creator h3{font:700 15px Cinzel,serif;margin:0}.creator small{color:var(--gold);font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.creator p{font-size:11px;color:var(--muted);margin:5px 0}.creator a{display:inline-block;color:var(--gold2);font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase;margin-top:10px}.empty{grid-column:1/-1;padding:35px;text-align:center;border:1px dashed #ffffff2b;color:var(--muted);font-size:12px}
+.video{background:var(--surface);border:1px solid var(--line);overflow:hidden}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#050505}.video-info{padding:15px}.video-info h3{font-size:12px;margin:0 0 5px}.video-info p{font-size:10px;color:var(--gold);margin:0;text-transform:uppercase;letter-spacing:1px}
+footer{padding:30px 0;border-top:1px solid var(--line);background:#070809}.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#807a70;font-size:10px;letter-spacing:1px}.foot strong{font-family:Cinzel,serif;color:var(--gold2);letter-spacing:2px}
+@media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;padding:22px 5%;background:#0c0d0e;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:620px;background-position:58% center}.hero-inner{padding:90px 0 120px}.rule-grid{grid-template-columns:1fr}.penalties{grid-column:auto}.creator-grid,.video-grid{grid-template-columns:1fr 1fr}.hero-bottom{font-size:8px}.section{padding:75px 0}}
+@media(max-width:520px){.creator-grid,.video-grid{grid-template-columns:1fr}.hero h1{font-size:52px}.hero p{font-size:13px}.hero-bottom span:last-child{display:none}.section-title{margin-bottom:32px}.rule{padding:20px}.discord-panel:before,.discord-panel:after{font-size:60px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#inicio"><div class="logo-mark"><span>𓂀</span></div><div class="logo-copy">TROPA DO EGITO<small>EUFORIA ROLEPLAY</small></div></a>
+<button class="menu" id="menuBtn" aria-label="Abrir menu">☰</button>
+<nav id="nav"><a href="#regras">Regulamento</a><a href="#influenciadores">Influenciadores</a><a href="#estrutura">Faça parte</a></nav>
+<a class="nav-cta" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Comunidade ↗</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap"><div class="hero-inner">
+<div class="overline">Euforia RP · Organização</div>
+<h1>TROPA DO <span>EGITO</span></h1>
+<p>Uma organização construída sobre respeito, disciplina e lealdade. Conheça nossos princípios, acompanhe nossos criadores e faça parte da nossa história em Euforia RP.</p>
+<div class="hero-actions"><a class="btn gold" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Entrar no Discord <span>↗</span></a><a class="btn ghost" href="#regras">Conhecer as regras <span>↓</span></a></div>
+</div></div><div class="wrap hero-bottom"><span><strong>𓂀</strong> Disciplina · Lealdade · Organização</span><span>Uma só tropa. Um só propósito.</span></div></section>
+
+<section class="section" id="regras"><div class="wrap">
+<div class="section-title"><div class="mini">Código de conduta · 01</div><h2>Regulamento <span>interno</span></h2><p>A Tropa do Egito é baseada em hierarquia, disciplina, confiança e responsabilidade. Todos os membros devem seguir estas diretrizes.</p></div>
+<div class="rule-grid">
+<article class="rule" data-num="01"><h3>01 / RESPEITO</h3><ul><li>Respeito entre todos é obrigatório.</li><li>Conflitos internos devem ser levados à liderança.</li></ul></article>
+<article class="rule" data-num="02"><h3>02 / HIERARQUIA</h3><ul><li>Respeite a cadeia de comando e sua função.</li><li>Decisões devem ser tratadas internamente.</li></ul></article>
+<article class="rule" data-num="03"><h3>03 / COMUNICAÇÃO</h3><ul><li>Mantenha comunicação clara e objetiva.</li><li>Informações internas são restritas.</li></ul></article>
+<article class="rule" data-num="04"><h3>04 / ATIVIDADE</h3><ul><li>Mantenha participação nas atividades.</li><li>Ausências devem ser comunicadas à gestão.</li></ul></article>
+<article class="rule" data-num="05"><h3>05 / RECURSOS</h3><ul><li>Utilize os recursos da organização com responsabilidade.</li><li>Retiradas e movimentações devem seguir as regras.</li></ul></article>
+<article class="rule" data-num="06"><h3>06 / NEGÓCIOS</h3><ul><li>Negociações devem seguir os procedimentos internos.</li><li>É proibido assumir compromissos sem autorização.</li></ul></article>
+<article class="rule" data-num="07"><h3>07 / FIDELIDADE</h3><ul><li>Informações internas não devem ser compartilhadas.</li><li>Não prejudique a organização por interesses pessoais.</li></ul></article>
+<article class="rule" data-num="08"><h3>08 / CONDUTA</h3><ul><li>Não comprometa a organização por atitudes individuais.</li><li>Siga as orientações da liderança.</li></ul></article>
+<article class="rule" data-num="09"><h3>09 / CARGOS</h3><ul><li>Cargos dependem de confiança, dedicação e atividade.</li><li>O descumprimento da função pode resultar em rebaixamento.</li></ul></article>
+<article class="rule penalties"><h3>10 / MEDIDAS DISCIPLINARES</h3><div class="penalty-tags"><span>Advertência</span><span>Suspensão</span><span>Rebaixamento</span><span>Remoção</span></div></article>
+</div><div class="motto">TROPA DO EGITO · <b>DISCIPLINA</b> · <b>LEALDADE</b> · <b>ORGANIZAÇÃO</b></div>
+</div></section>
+
+<section class="section alt" id="influenciadores"><div class="wrap">
+<div class="section-title"><div class="mini">Representante oficial · 02</div><h2>Influenciador <span>oficial</span></h2><p>Acompanhe o conteúdo e as novidades da Tropa do Egito através do nosso criador.</p></div>
+<div class="creator-grid" id="creatorList"></div>
+</div></section>
+
+<section class="section" id="estrutura"><div class="wrap">
+<div class="section-title"><div class="mini">Faça parte · 03</div><h2>Entre para a <span>organização</span></h2><p>Quer conhecer a Tropa do Egito? Veja como começar sua caminhada com a gente em Euforia RP.</p></div>
+<div class="rule-grid">
+<article class="rule" data-num="01"><h3>01 / CONHEÇA A TROPA</h3><ul><li>Entre no nosso servidor oficial do Discord.</li><li>Leia o regulamento e conheça os princípios da organização.</li></ul></article>
+<article class="rule" data-num="02"><h3>02 / FALE COM A EQUIPE</h3><ul><li>Procure os canais de atendimento e recrutamento.</li><li>Tire suas dúvidas diretamente com a liderança ou recrutadores.</li></ul></article>
+<article class="rule" data-num="03"><h3>03 / ESTEJA PREPARADO</h3><ul><li>Tenha compromisso, respeito e disposição para participar.</li><li>Siga as orientações da equipe durante o processo de entrada.</li></ul></article>
+<article class="rule" data-num="04"><h3>04 / EVOLUA COM A TROPA</h3><ul><li>Participe das atividades e mantenha uma boa conduta.</li><li>Construa sua trajetória com dedicação e lealdade.</li></ul></article>
+</div>
+<div style="text-align:center;margin-top:30px"><a class="btn gold" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Acessar recrutamento no Discord ↗</a></div>
+</div></section>
+
+<section class="section alt" id="discord"><div class="wrap"><div class="discord-panel"><div class="symbol">𓂀</div><div class="overline" style="justify-content:center">Faça parte da organização</div><h2>Seu lugar é <span style="color:var(--gold2)">na tropa.</span></h2><p>Entre no nosso Discord para acompanhar os comunicados, conhecer a organização e falar com a equipe da Tropa do Egito.</p><a class="btn gold" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Acessar nosso Discord ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>𓂀 TROPA DO EGITO</strong><span>EUFORIA RP</span><span>Disciplina · Lealdade · Organização</span><span>© <b id="year"></b></span></div></footer>
+<script>
+// CADASTRO DE INFLUENCIADORES: preencha os campos abaixo.
+// Exemplo: {nome:"TLZIN", id:"123456", canal:"YouTube", link:"https://youtube.com/@canal"}
+const influencers = [{nome:"Tlz", id:"23381", canal:"Tlzin", link:"https://www.youtube.com/@tlzin5773"}];
+const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe = s => {try{const u=new URL(s);return u.protocol==="https:"?u.href:"#"}catch{return "#"}};
+const creators=document.getElementById("creatorList");
+if(influencers.length) creators.innerHTML=influencers.map(c=>`<article class="creator"><div class="creator-top"><div class="creator-icon">▶</div><div><h3>${esc(c.nome)}</h3><small>${esc(c.canal)}</small></div></div><p><b>ID:</b> ${esc(c.id)}</p><a href="${safe(c.link)}" target="_blank" rel="noopener">Visitar canal ↗</a></article>`).join("");
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.querySelectorAll("#nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
+</script>
+</body></html>
