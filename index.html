@@ -1,103 +1,1181 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090a0b">
-<meta name="description" content="Tropa do Egito — Euforia RP. Disciplina, lealdade e organização.">
-<title>TROPA DO EGITO — Euforia RP</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#08090a;--surface:#111315;--surface2:#17191b;--gold:#c69a48;--gold2:#f0d18b;--cream:#f2eadb;--muted:#aaa49a;--line:#ffffff14;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 0%,#6e4b1b20,transparent 48%),linear-gradient(90deg,transparent 49.9%,#ffffff03 50%,transparent 50.1%)}
-.wrap{width:min(var(--max),91%);margin:auto}
-header{height:78px;position:sticky;top:0;z-index:30;background:#090a0bea;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.logo{display:flex;align-items:center;gap:12px}.logo-mark{height:42px;width:42px;border:1px solid #b88b3d88;display:grid;place-items:center;color:var(--gold2);font-size:21px;transform:rotate(45deg);border-radius:5px}.logo-mark span{transform:rotate(-45deg)}.logo-copy{font-family:Cinzel,serif;font-weight:800;letter-spacing:1.5px;font-size:14px;line-height:1.25}.logo-copy small{display:block;font:700 9px Manrope,sans-serif;letter-spacing:3px;color:var(--gold);margin-top:4px}
-nav{display:flex;align-items:center;gap:30px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#c5beb1}nav a{transition:.2s}nav a:hover{color:var(--gold2)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid var(--gold);font-size:11px;letter-spacing:1.4px;font-weight:900;text-transform:uppercase;transition:.25s}.nav-cta{color:var(--gold2)}.btn.gold{background:linear-gradient(135deg,#e4c27b,#b8893c);color:#17120a;border:0}.btn.ghost{border-color:#ffffff35;background:#ffffff08;color:var(--cream)}.btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 10px 30px #c69a4825}
-.menu{display:none;background:none;border:1px solid var(--line);color:var(--cream);padding:8px 12px}
-.hero{min-height:680px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#08090a 4%,#08090ac9 48%,#08090a55 100%),url('https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=2200&q=85') center 43%/cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),transparent 22%,transparent 78%,#08090a80);pointer-events:none}
-.hero-inner{position:relative;z-index:1;padding:100px 0 120px;max-width:720px}
-.overline{display:flex;align-items:center;gap:13px;color:var(--gold2);font-size:10px;letter-spacing:4px;font-weight:900;text-transform:uppercase}.overline:before{content:"";width:42px;height:1px;background:var(--gold)}
-.hero h1{font:600 clamp(48px,8vw,92px)/.99 Cinzel,serif;letter-spacing:-2px;margin:27px 0 20px;text-shadow:0 5px 35px #000}.hero h1 span{display:block;color:var(--gold2);font-weight:800}.hero p{font-size:15px;color:#d0c8b9;max-width:510px;margin:0 0 32px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
-.hero-bottom{position:absolute;z-index:2;bottom:25px;left:0;right:0;display:flex;justify-content:space-between;align-items:center;color:#b9ad98;font-size:9px;letter-spacing:2.5px;text-transform:uppercase}.hero-bottom strong{color:var(--gold2)}
-.section{padding:100px 0;position:relative}.section.alt{background:linear-gradient(180deg,#0c0d0e,#101112 50%,#0c0d0e);border-block:1px solid var(--line)}
-.section-title{text-align:center;margin:0 auto 48px;max-width:650px}.section-title .mini{font-size:9px;letter-spacing:4px;color:var(--gold);font-weight:900;text-transform:uppercase}.section-title h2{font:600 clamp(30px,5vw,47px)/1.15 Cinzel,serif;margin:12px 0;color:var(--cream)}.section-title h2 span{color:var(--gold2)}.section-title p{color:var(--muted);font-size:13px;margin:0}
-.rule-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.rule{background:linear-gradient(120deg,#17191a,#101213);border:1px solid var(--line);padding:23px 25px;position:relative;overflow:hidden;transition:.25s}.rule:after{content:attr(data-num);position:absolute;right:16px;top:1px;font:800 56px Cinzel,serif;color:#c69a480d}.rule:hover{border-color:#c69a4866;transform:translateY(-3px)}.rule h3{position:relative;margin:0 0 11px;font:700 14px Cinzel,serif;letter-spacing:1px;color:var(--gold2)}.rule ul{position:relative;margin:0;padding-left:17px;color:#c1bbb0;font-size:12px}.rule li{padding:3px 0}.rule li::marker{color:var(--gold)}
-.penalties{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(100deg,#241d12,#141414);border-color:#8d6b344a}.penalties h3{margin:0}.penalty-tags{display:flex;gap:8px;flex-wrap:wrap}.penalty-tags span{border:1px solid #9e793b70;padding:7px 11px;color:var(--gold2);font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
-.motto{margin-top:35px;text-align:center;color:#827b70;font-size:10px;letter-spacing:4px;font-weight:800}.motto b{color:var(--gold2);font-weight:800}
-.discord-panel{position:relative;overflow:hidden;padding:58px 25px;text-align:center;border:1px solid #b58a465c;background:radial-gradient(ellipse at 50% 0%,#bd8d3a20,transparent 65%),linear-gradient(130deg,#17130d,#111315 70%)}.discord-panel:before,.discord-panel:after{content:"✧";position:absolute;color:#c69a4838;font-size:100px;top:4px}.discord-panel:before{left:5%}.discord-panel:after{right:5%}.discord-panel .symbol{font-size:32px;color:var(--gold2)}.discord-panel h2{font:600 clamp(26px,4vw,40px) Cinzel,serif;margin:7px 0}.discord-panel p{color:var(--muted);font-size:13px;max-width:550px;margin:0 auto 24px}
-.creator-grid,.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.creator{padding:23px;background:var(--surface);border:1px solid var(--line);position:relative}.creator-top{display:flex;align-items:center;gap:13px;margin-bottom:18px}.creator-icon{width:45px;height:45px;display:grid;place-items:center;border:1px solid #b58a465c;color:var(--gold2);font-size:18px}.creator h3{font:700 15px Cinzel,serif;margin:0}.creator small{color:var(--gold);font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.creator p{font-size:11px;color:var(--muted);margin:5px 0}.creator a{display:inline-block;color:var(--gold2);font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase;margin-top:10px}.empty{grid-column:1/-1;padding:35px;text-align:center;border:1px dashed #ffffff2b;color:var(--muted);font-size:12px}
-.video{background:var(--surface);border:1px solid var(--line);overflow:hidden}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#050505}.video-info{padding:15px}.video-info h3{font-size:12px;margin:0 0 5px}.video-info p{font-size:10px;color:var(--gold);margin:0;text-transform:uppercase;letter-spacing:1px}
-footer{padding:30px 0;border-top:1px solid var(--line);background:#070809}.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#807a70;font-size:10px;letter-spacing:1px}.foot strong{font-family:Cinzel,serif;color:var(--gold2);letter-spacing:2px}
-@media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;padding:22px 5%;background:#0c0d0e;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:620px;background-position:58% center}.hero-inner{padding:90px 0 120px}.rule-grid{grid-template-columns:1fr}.penalties{grid-column:auto}.creator-grid,.video-grid{grid-template-columns:1fr 1fr}.hero-bottom{font-size:8px}.section{padding:75px 0}}
-@media(max-width:520px){.creator-grid,.video-grid{grid-template-columns:1fr}.hero h1{font-size:52px}.hero p{font-size:13px}.hero-bottom span:last-child{display:none}.section-title{margin-bottom:32px}.rule{padding:20px}.discord-panel:before,.discord-panel:after{font-size:60px}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TROPA DO EGITO | Euforia RP</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Temática Egípcia Imperial) & Plus Jakarta Sans (Legibilidade Moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cinzel': ['"Cinzel"', 'serif'],
+                        'sans': ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#050507',
+                            900: '#0A0A0D',
+                            800: '#121218',
+                            700: '#1B1B24',
+                        },
+                        gold: {
+                            300: '#FCE694',
+                            400: '#F3D06B',
+                            500: '#D4AF37',
+                            600: '#AA8220',
+                            700: '#7A5B10',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'shimmer': 'shimmer 3s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: '0.45', transform: 'scale(1)' },
+                            '50%': { opacity: '0.85', transform: 'scale(1.04)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '200% center' },
+                            '100%': { backgroundPosition: '-200% center' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados para atmosfera egípcia de alto luxo com suporte a imagem de fundo */
+        :root {
+            /* Altere a URL abaixo para definir a imagem de fundo padrão do site */
+            --bg-image: url('https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=1920&q=85');
+            --bg-overlay-opacity: 0.62;
+        }
+
+        body {
+            background-color: #050507;
+            color: #F4F4F6;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Camada fixa da Imagem de Fundo */
+        #custom-bg-layer {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background-image: var(--bg-image);
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            transition: background-image 0.4s ease;
+        }
+
+        /* Película escura ajustável para manter a leitura do dourado e branco */
+        #custom-bg-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: radial-gradient(circle at 50% 15%, rgba(5, 5, 7, 0.45) 0%, rgba(5, 5, 7, var(--bg-overlay-opacity)) 100%);
+            pointer-events: none;
+        }
+
+        /* Padrão geométrico sutil estilo templo egípcio transparente */
+        .egyptian-grid {
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 65%),
+                linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+            background-size: 100% 100%, 48px 48px, 48px 48px;
+        }
+
+        /* Texto Dourado Metálico */
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #FCE694 0%, #D4AF37 45%, #AA8220 75%, #F3D06B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+        }
+
+        /* Borda Dourada Elegante com Transparência (Glassmorphism) para ver a imagem de fundo */
+        .gold-card {
+            background: linear-gradient(160deg, rgba(12, 12, 16, 0.48) 0%, rgba(5, 5, 7, 0.62) 100%);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(212, 175, 55, 0.32);
+            box-shadow: 0 10px 35px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 0 rgba(252, 230, 148, 0.16);
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .gold-card:hover {
+            background: linear-gradient(160deg, rgba(18, 18, 24, 0.62) 0%, rgba(8, 8, 12, 0.74) 100%);
+            border-color: rgba(212, 175, 55, 0.75);
+            box-shadow: 0 18px 45px -12px rgba(212, 175, 55, 0.25), inset 0 1px 0 0 rgba(252, 230, 148, 0.3);
+            transform: translateY(-4px);
+        }
+
+        /* Caixas internas também translúcidas */
+        .glass-subcard {
+            background: rgba(5, 5, 7, 0.45);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+        }
+
+        /* Botão Principal Dourado */
+        .btn-gold {
+            background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #9E781C 100%);
+            color: #050507;
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            box-shadow: 0 0 38px rgba(243, 208, 107, 0.65);
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+        }
+
+        /* Divisor Ornamental Egípcio */
+        .egypt-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .egypt-divider::before,
+        .egypt-divider::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            max-width: 180px;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.6), transparent);
+        }
+
+        /* Animação de Revelação no Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050507;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3d3110;
+            border-radius: 9999px;
+            border: 1px solid #D4AF37;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
 </head>
-<body>
-<header><div class="wrap nav">
-<a class="logo" href="#inicio"><div class="logo-mark"><span>𓂀</span></div><div class="logo-copy">TROPA DO EGITO<small>EUFORIA ROLEPLAY</small></div></a>
-<button class="menu" id="menuBtn" aria-label="Abrir menu">☰</button>
-<nav id="nav"><a href="#regras">Regulamento</a><a href="#influenciadores">Influenciadores</a><a href="#estrutura">Faça parte</a></nav>
-<a class="nav-cta" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Comunidade ↗</a>
-</div></header>
-<main>
-<section class="hero" id="inicio"><div class="wrap"><div class="hero-inner">
-<div class="overline">Euforia RP · Organização</div>
-<h1>TROPA DO <span>EGITO</span></h1>
-<p>Uma organização construída sobre respeito, disciplina e lealdade. Conheça nossos princípios, acompanhe nossos criadores e faça parte da nossa história em Euforia RP.</p>
-<div class="hero-actions"><a class="btn gold" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Entrar no Discord <span>↗</span></a><a class="btn ghost" href="#regras">Conhecer as regras <span>↓</span></a></div>
-</div></div><div class="wrap hero-bottom"><span><strong>𓂀</strong> Disciplina · Lealdade · Organização</span><span>Uma só tropa. Um só propósito.</span></div></section>
+<body class="egyptian-grid font-sans antialiased selection:bg-gold-500 selection:text-obsidian-950">
 
-<section class="section" id="regras"><div class="wrap">
-<div class="section-title"><div class="mini">Código de conduta · 01</div><h2>Regulamento <span>interno</span></h2><p>A Tropa do Egito é baseada em hierarquia, disciplina, confiança e responsabilidade. Todos os membros devem seguir estas diretrizes.</p></div>
-<div class="rule-grid">
-<article class="rule" data-num="01"><h3>01 / RESPEITO</h3><ul><li>Respeito entre todos é obrigatório.</li><li>Conflitos internos devem ser levados à liderança.</li></ul></article>
-<article class="rule" data-num="02"><h3>02 / HIERARQUIA</h3><ul><li>Respeite a cadeia de comando e sua função.</li><li>Decisões devem ser tratadas internamente.</li></ul></article>
-<article class="rule" data-num="03"><h3>03 / COMUNICAÇÃO</h3><ul><li>Mantenha comunicação clara e objetiva.</li><li>Informações internas são restritas.</li></ul></article>
-<article class="rule" data-num="04"><h3>04 / ATIVIDADE</h3><ul><li>Mantenha participação nas atividades.</li><li>Ausências devem ser comunicadas à gestão.</li></ul></article>
-<article class="rule" data-num="05"><h3>05 / RECURSOS</h3><ul><li>Utilize os recursos da organização com responsabilidade.</li><li>Retiradas e movimentações devem seguir as regras.</li></ul></article>
-<article class="rule" data-num="06"><h3>06 / NEGÓCIOS</h3><ul><li>Negociações devem seguir os procedimentos internos.</li><li>É proibido assumir compromissos sem autorização.</li></ul></article>
-<article class="rule" data-num="07"><h3>07 / FIDELIDADE</h3><ul><li>Informações internas não devem ser compartilhadas.</li><li>Não prejudique a organização por interesses pessoais.</li></ul></article>
-<article class="rule" data-num="08"><h3>08 / CONDUTA</h3><ul><li>Não comprometa a organização por atitudes individuais.</li><li>Siga as orientações da liderança.</li></ul></article>
-<article class="rule" data-num="09"><h3>09 / CARGOS</h3><ul><li>Cargos dependem de confiança, dedicação e atividade.</li><li>O descumprimento da função pode resultar em rebaixamento.</li></ul></article>
-<article class="rule penalties"><h3>10 / MEDIDAS DISCIPLINARES</h3><div class="penalty-tags"><span>Advertência</span><span>Suspensão</span><span>Rebaixamento</span><span>Remoção</span></div></article>
-</div><div class="motto">TROPA DO EGITO · <b>DISCIPLINA</b> · <b>LEALDADE</b> · <b>ORGANIZAÇÃO</b></div>
-</div></section>
+    <!-- Camadas Fixas da Imagem de Fundo -->
+    <div id="custom-bg-layer"></div>
+    <div id="custom-bg-overlay"></div>
 
-<section class="section alt" id="influenciadores"><div class="wrap">
-<div class="section-title"><div class="mini">Representante oficial · 02</div><h2>Influenciador <span>oficial</span></h2><p>Acompanhe o conteúdo e as novidades da Tropa do Egito através do nosso criador.</p></div>
-<div class="creator-grid" id="creatorList"></div>
-</div></section>
+    <!-- Botão Flutuante + Painel Rápido para Trocar a Imagem de Fundo -->
+    <div class="fixed bottom-6 left-6 z-50">
+        <button id="toggle-bg-panel" title="Personalizar Imagem de Fundo" class="px-4 py-3 rounded-xl bg-obsidian-950/75 hover:bg-obsidian-900 border border-gold-500/45 text-gold-300 backdrop-blur-md shadow-2xl flex items-center gap-2 text-xs font-semibold uppercase tracking-wider transition-all">
+            <i data-lucide="image" class="w-4 h-4 text-gold-400"></i>
+            <span class="hidden sm:inline">Fundo</span>
+        </button>
 
-<section class="section" id="estrutura"><div class="wrap">
-<div class="section-title"><div class="mini">Faça parte · 03</div><h2>Entre para a <span>organização</span></h2><p>Quer conhecer a Tropa do Egito? Veja como começar sua caminhada com a gente em Euforia RP.</p></div>
-<div class="rule-grid">
-<article class="rule" data-num="01"><h3>01 / CONHEÇA A TROPA</h3><ul><li>Entre no nosso servidor oficial do Discord.</li><li>Leia o regulamento e conheça os princípios da organização.</li></ul></article>
-<article class="rule" data-num="02"><h3>02 / FALE COM A EQUIPE</h3><ul><li>Procure os canais de atendimento e recrutamento.</li><li>Tire suas dúvidas diretamente com a liderança ou recrutadores.</li></ul></article>
-<article class="rule" data-num="03"><h3>03 / ESTEJA PREPARADO</h3><ul><li>Tenha compromisso, respeito e disposição para participar.</li><li>Siga as orientações da equipe durante o processo de entrada.</li></ul></article>
-<article class="rule" data-num="04"><h3>04 / EVOLUA COM A TROPA</h3><ul><li>Participe das atividades e mantenha uma boa conduta.</li><li>Construa sua trajetória com dedicação e lealdade.</li></ul></article>
-</div>
-<div style="text-align:center;margin-top:30px"><a class="btn gold" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Acessar recrutamento no Discord ↗</a></div>
-</div></section>
+        <div id="bg-customizer-panel" class="hidden mt-3 w-80 sm:w-96 p-5 rounded-2xl bg-obsidian-950/90 border border-gold-500/45 backdrop-blur-xl shadow-2xl text-left">
+            <div class="flex items-center justify-between mb-3">
+                <h4 class="font-cinzel font-bold text-sm text-gold-300 uppercase">Imagem de Fundo</h4>
+                <button id="close-bg-panel" class="text-gray-400 hover:text-white">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <p class="text-xs text-gray-400 mb-3">Cole o link de uma imagem ou envie um arquivo do seu PC/celular:</p>
+            
+            <!-- Inserir por URL -->
+            <div class="flex gap-2 mb-3">
+                <input type="url" id="bg-url-input" placeholder="https://exemplo.com/imagem.jpg" class="flex-1 bg-obsidian-900/90 border border-gold-500/30 rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-gold-400">
+                <button id="apply-bg-url" class="btn-gold px-3.5 py-2 rounded-xl font-bold text-xs uppercase">Aplicar</button>
+            </div>
 
-<section class="section alt" id="discord"><div class="wrap"><div class="discord-panel"><div class="symbol">𓂀</div><div class="overline" style="justify-content:center">Faça parte da organização</div><h2>Seu lugar é <span style="color:var(--gold2)">na tropa.</span></h2><p>Entre no nosso Discord para acompanhar os comunicados, conhecer a organização e falar com a equipe da Tropa do Egito.</p><a class="btn gold" href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener">Acessar nosso Discord ↗</a></div></div></section>
-</main>
-<footer><div class="wrap foot"><strong>𓂀 TROPA DO EGITO</strong><span>EUFORIA RP</span><span>Disciplina · Lealdade · Organização</span><span>© <b id="year"></b></span></div></footer>
-<script>
-// CADASTRO DE INFLUENCIADORES: preencha os campos abaixo.
-// Exemplo: {nome:"TLZIN", id:"123456", canal:"YouTube", link:"https://youtube.com/@canal"}
-const influencers = [{nome:"Tlz", id:"23381", canal:"Tlzin", link:"https://www.youtube.com/@tlzin5773"}];
-const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safe = s => {try{const u=new URL(s);return u.protocol==="https:"?u.href:"#"}catch{return "#"}};
-const creators=document.getElementById("creatorList");
-if(influencers.length) creators.innerHTML=influencers.map(c=>`<article class="creator"><div class="creator-top"><div class="creator-icon">▶</div><div><h3>${esc(c.nome)}</h3><small>${esc(c.canal)}</small></div></div><p><b>ID:</b> ${esc(c.id)}</p><a href="${safe(c.link)}" target="_blank" rel="noopener">Visitar canal ↗</a></article>`).join("");
-document.getElementById("year").textContent=new Date().getFullYear();
-document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
-document.querySelectorAll("#nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
-</script>
-</body></html>
+            <!-- Upload Local -->
+            <label class="w-full py-2.5 px-3 rounded-xl bg-obsidian-900/80 hover:bg-obsidian-800 border border-dashed border-gold-500/40 text-gold-300 text-xs font-medium flex items-center justify-center gap-2 cursor-pointer transition-colors mb-3">
+                <i data-lucide="upload" class="w-4 h-4"></i>
+                <span>Escolher imagem do dispositivo</span>
+                <input type="file" id="bg-file-input" accept="image/*" class="hidden">
+            </label>
+
+            <!-- Controle de Escurecimento / Transparência -->
+            <div>
+                <div class="flex justify-between text-[11px] text-gray-400 mb-1">
+                    <span>Visibilidade do Fundo</span>
+                    <span id="overlay-percent-label">38% visível</span>
+                </div>
+                <input type="range" id="bg-opacity-slider" min="15" max="85" value="62" class="w-full accent-amber-400 cursor-pointer">
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast de Notificação Personalizado (Substitui qualquer alert) -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-obsidian-800 border border-gold-500/60 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 backdrop-blur-md">
+            <div class="w-8 h-8 rounded-full bg-gold-500/20 flex items-center justify-center text-gold-400">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+                <p id="toast-title" class="text-sm font-semibold text-gold-300 font-cinzel">Copiado com sucesso</p>
+                <p id="toast-desc" class="text-xs text-gray-300">Informação pronta para colar.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         NAVEGAÇÃO SUPERIOR (FIXA & RESPONSIVA)
+    =========================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-40 transition-all duration-300 bg-obsidian-950/55 backdrop-blur-md border-b border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo / Emblema Olho de Hórus -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-500/20 to-obsidian-900 border border-gold-500/40 flex items-center justify-center group-hover:border-gold-400 transition-all shadow-lg shadow-gold-500/10">
+                        <!-- SVG Olho de Hórus Minimalista -->
+                        <svg class="w-7 h-7 text-gold-400 group-hover:scale-110 transition-transform" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 26C15 16 26 14 36 16C45 18 53 23 58 27" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                            <path d="M12 31C20 23 33 22 44 29C35 37 21 37 12 31Z" stroke="currentColor" stroke-width="3" fill="rgba(212,175,55,0.18)"/>
+                            <circle cx="28" cy="30" r="4.5" fill="currentColor"/>
+                            <path d="M29 35V46C29 50 25 53 21 51C18 49.5 18 45 21 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M35 34L45 45L54 42" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-cinzel font-bold text-lg sm:text-xl tracking-wider gold-text-gradient leading-none">TROPA DO EGITO</span>
+                        <span class="block text-[10px] sm:text-xs tracking-[0.28em] text-gold-500/80 uppercase mt-1 font-medium">Euforia RP</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#inicio" class="text-sm font-medium text-gray-300 hover:text-gold-400 transition-colors">Início</a>
+                    <a href="#organizacao" class="text-sm font-medium text-gray-300 hover:text-gold-400 transition-colors">A Organização</a>
+                    <a href="#regulamento" class="text-sm font-medium text-gray-300 hover:text-gold-400 transition-colors">Regulamento (10 Regras)</a>
+                    <a href="#influenciador" class="text-sm font-medium text-gray-300 hover:text-gold-400 transition-colors">Influenciador Oficial</a>
+                </nav>
+
+                <!-- Botão CTA Discord Desktop -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener noreferrer" class="btn-gold px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider flex items-center gap-2">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                        Entrar no Discord
+                    </a>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Abrir menu" class="md:hidden p-2.5 rounded-xl bg-obsidian-800 border border-gold-500/30 text-gold-400 hover:bg-obsidian-700 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Expansível -->
+        <div id="mobile-menu" class="hidden md:hidden bg-obsidian-900/98 border-b border-gold-500/30 px-4 pt-3 pb-6 space-y-3 backdrop-blur-xl">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Início</a>
+            <a href="#organizacao" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">A Organização</a>
+            <a href="#regulamento" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Regulamento Oficial</a>
+            <a href="#influenciador" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Influenciador Oficial (Tlz)</a>
+            <div class="pt-2">
+                <a href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener noreferrer" class="btn-gold w-full py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider flex items-center justify-center gap-2">
+                    Entrar no Discord Oficial
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         1. PÁGINA INICIAL (HERO CINEMATOGRÁFICO)
+    =========================================== -->
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden">
+        <!-- Camadas de Fundo Cinematográficas -->
+        <div class="absolute inset-0 z-0">
+            <!-- Efeito Radial Dourado Central -->
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] sm:w-[780px] h-[520px] sm:h-[780px] bg-gold-500/10 rounded-full blur-[130px] animate-pulse-glow"></div>
+            
+            <!-- Silhueta Arquitetônica de Pirâmide / Monumento Egípcio em SVG -->
+            <svg class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-6xl opacity-20 pointer-events-none" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="600,40 240,420 960,420" fill="url(#pyramidGrad)" stroke="#D4AF37" stroke-width="1"/>
+                <polygon points="260,150 20,420 500,420" fill="url(#pyramidGrad2)" stroke="#D4AF37" stroke-width="0.6"/>
+                <polygon points="940,170 720,420 1160,420" fill="url(#pyramidGrad2)" stroke="#D4AF37" stroke-width="0.6"/>
+                <line x1="0" y1="419" x2="1200" y2="419" stroke="#D4AF37" stroke-opacity="0.4"/>
+                <defs>
+                    <linearGradient id="pyramidGrad" x1="600" y1="40" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.35"/>
+                        <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+                    </linearGradient>
+                    <linearGradient id="pyramidGrad2" x1="260" y1="150" x2="260" y2="420" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
+                        <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+
+            <!-- Canvas de Partículas de Areia Dourada -->
+            <canvas id="gold-dust-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-65"></canvas>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Badge Cidade Euforia RP -->
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-obsidian-800/90 border border-gold-500/40 mb-8 shadow-lg backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                <span class="text-xs sm:text-sm font-semibold tracking-[0.22em] uppercase text-gold-300">Cidade Euforia RP • Operação Oficial</span>
+            </div>
+
+            <!-- Emblema Central: Olho de Hórus Monumental -->
+            <div class="mx-auto w-28 h-28 sm:w-36 sm:h-36 mb-8 relative flex items-center justify-center animate-float">
+                <div class="absolute inset-0 rounded-full border border-gold-500/30 rotate-45"></div>
+                <div class="absolute inset-2 rounded-full border border-gold-400/20"></div>
+                <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-obsidian-950/55 backdrop-blur-md border border-gold-500/60 shadow-[0_0_50px_rgba(212,175,55,0.28)] flex items-center justify-center">
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 text-gold-400 drop-shadow-[0_0_12px_rgba(212,175,55,0.6)]" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 25C15 14 27 12 38 15C47 17 55 22 60 27" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+                        <path d="M11 31C20 22 34 21 46 29C36 38 21 38 11 31Z" stroke="currentColor" stroke-width="2.8" fill="rgba(212,175,55,0.2)"/>
+                        <circle cx="28.5" cy="30" r="4.8" fill="currentColor"/>
+                        <path d="M29 35.5V47C29 51.5 24.5 54.5 20.5 52C17.5 50 17.5 45.5 21 44.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+                        <path d="M35.5 34.5L46 46L56 42.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Título Principal -->
+            <h1 class="font-cinzel font-black text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-wider uppercase leading-tight mb-4">
+                <span class="gold-text-gradient drop-shadow-[0_4px_24px_rgba(212,175,55,0.25)]">TROPA DO EGITO</span>
+            </h1>
+
+            <!-- Divisor Ornamental -->
+            <div class="egypt-divider my-5">
+                <svg class="w-5 h-5 text-gold-400" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="12,2 22,12 12,22 2,12"/>
+                </svg>
+            </div>
+
+            <!-- Slogan Oficial -->
+            <p class="font-cinzel text-lg sm:text-2xl md:text-3xl text-gold-300/95 tracking-widest uppercase font-semibold max-w-3xl mx-auto mb-5">
+                “O Olho que Tudo Vê. A Ordem que Governa Euforia RP.”
+            </p>
+            <p class="text-gray-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto leading-relaxed mb-10">
+                Forjada na disciplina inabalável, lealdade absoluta e inteligência estratégica. A <strong class="text-gold-300 font-semibold">Tropa do Egito</strong> estabelece seu império nas ruas de <strong class="text-white font-semibold">Euforia RP</strong> com honra, estrutura e domínio territorial.
+            </p>
+
+            <!-- Botões de Ação -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
+                <a href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener noreferrer" class="btn-gold w-full sm:w-auto px-8 py-4 rounded-xl font-extrabold text-sm sm:text-base uppercase tracking-wider flex items-center justify-center gap-3">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                    Entrar no Discord da Tropa
+                </a>
+                <a href="#regulamento" class="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm sm:text-base uppercase tracking-wider text-gold-300 bg-obsidian-800/90 border border-gold-500/40 hover:bg-gold-500/10 hover:border-gold-400 transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="scroll-text" class="w-5 h-5 text-gold-400"></i>
+                    Ler Regulamento Oficial
+                </a>
+            </div>
+
+            <!-- Indicadores Rápidos -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <div class="gold-card rounded-2xl p-4 text-center">
+                    <span class="block font-cinzel text-2xl sm:text-3xl font-bold text-gold-400">EUFORIA</span>
+                    <span class="text-xs uppercase tracking-widest text-gray-400 mt-1 block">Cidade Sede</span>
+                </div>
+                <div class="gold-card rounded-2xl p-4 text-center">
+                    <span class="block font-cinzel text-2xl sm:text-3xl font-bold text-gold-400">10 LEIS</span>
+                    <span class="text-xs uppercase tracking-widest text-gray-400 mt-1 block">Código de Conduta</span>
+                </div>
+                <div class="gold-card rounded-2xl p-4 text-center">
+                    <span class="block font-cinzel text-2xl sm:text-3xl font-bold text-gold-400">100%</span>
+                    <span class="text-xs uppercase tracking-widest text-gray-400 mt-1 block">Fidelidade & Ordem</span>
+                </div>
+                <div class="gold-card rounded-2xl p-4 text-center">
+                    <span class="block font-cinzel text-2xl sm:text-3xl font-bold text-gold-400">ATIVO</span>
+                    <span class="text-xs uppercase tracking-widest text-gray-400 mt-1 block">Recrutamento Aberto</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         2. ÁREA DA ORGANIZAÇÃO (INSTITUCIONAL, HIERARQUIA, ATIVIDADES & RECRUTAMENTO)
+    =========================================== -->
+    <section id="organizacao" class="py-24 relative border-t border-gold-500/20 bg-obsidian-950/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Cabeçalho da Seção -->
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.3em] text-gold-400 block mb-2">Estrutura Imperial</span>
+                <h2 class="font-cinzel text-3xl sm:text-5xl font-bold gold-text-gradient uppercase">A Organização</h2>
+                <div class="egypt-divider my-4">
+                    <i data-lucide="crown" class="w-5 h-5 text-gold-400"></i>
+                </div>
+                <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                    Conheça os pilares que sustentam a <strong class="text-gold-300">Tropa do Egito</strong> na cidade <strong class="text-white">Euforia RP</strong>. Operamos com planejamento tático, economia organizada e respeito rigoroso à cadeia de comando.
+                </p>
+            </div>
+
+            <!-- Grid Principal: Institucional & Atividades -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <!-- Bloco Institucional -->
+                <div class="gold-card rounded-3xl p-7 sm:p-9 reveal">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 shrink-0">
+                            <i data-lucide="landmark" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-cinzel text-xl sm:text-2xl font-bold text-white">Identidade Institucional</h3>
+                            <p class="text-xs uppercase tracking-widest text-gold-400">Doutrina da Tropa do Egito</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-5">
+                        A <strong class="text-gold-300">Tropa do Egito</strong> nasceu com o propósito de unir jogadores comprometidos com o Roleplay sério, imersivo e estratégico dentro da <strong class="text-white">Euforia RP</strong>. Nossa marca carrega a simbologia do <strong class="text-gold-300">Olho de Hórus</strong>: vigilância constante, proteção aos nossos aliados e sabedoria na tomada de decisões.
+                    </p>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed mb-6">
+                        Não toleramos desorganização ou atitudes individuais que comprometam o coletivo. Cada membro representa a coroa da organização dentro e fora da cidade, mantendo postura exemplar em negociações, operações e alianças.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-gold-500/15">
+                        <div class="flex items-center gap-2.5 text-sm text-gold-300">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-gold-400 shrink-0"></i>
+                            <span>IRMANDADE INQUEBRÁVEL</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-sm text-gold-300">
+                            <i data-lucide="eye" class="w-5 h-5 text-gold-400 shrink-0"></i>
+                            <span>INTELIGÊNCIA & ESTRATÉGIA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloco de Atividades & Operações -->
+                <div class="gold-card rounded-3xl p-7 sm:p-9 reveal">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 shrink-0">
+                            <i data-lucide="swords" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-cinzel text-xl sm:text-2xl font-bold text-white">Atividades & Operações</h3>
+                            <p class="text-xs uppercase tracking-widest text-gold-400">Atuação na Euforia RP</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-4 rounded-2xl glass-subcard flex items-start gap-3.5">
+                            <i data-lucide="gem" class="w-5 h-5 text-gold-400 mt-0.5 shrink-0"></i>
+                            <div>
+                                <h4 class="font-cinzel font-bold text-sm sm:text-base text-gold-300">Gestão de Recursos & Economia</h4>
+                                <p class="text-xs sm:text-sm text-gray-300 mt-1">Farm coordenado, abastecimento do cofre da organização, produção logística e controle rigoroso de materiais e armamentos.</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-2xl glass-subcard flex items-start gap-3.5">
+                            <i data-lucide="handshake" class="w-5 h-5 text-gold-400 mt-0.5 shrink-0"></i>
+                            <div>
+                                <h4 class="font-cinzel font-bold text-sm sm:text-base text-gold-300">Diplomacia, Comércio & Negócios</h4>
+                                <p class="text-xs sm:text-sm text-gray-300 mt-1">Acordos comerciais de alto nível com outras organizações, parcerias estratégicas e controle de rotas autorizadas pela liderança.</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-2xl glass-subcard flex items-start gap-3.5">
+                            <i data-lucide="crosshair" class="w-5 h-5 text-gold-400 mt-0.5 shrink-0"></i>
+                            <div>
+                                <h4 class="font-cinzel font-bold text-sm sm:text-base text-gold-300">Ações Táticas & Defesa Territorial</h4>
+                                <p class="text-xs sm:text-sm text-gray-300 mt-1">Operações planejadas com comunicação limpa em rádio, escoltas, domínio de território e resposta imediata sob comando superior.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hierarquia da Organização -->
+            <div class="mb-16 reveal">
+                <div class="text-center mb-10">
+                    <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white uppercase">Cadeia de <span class="text-gold-400">Hierarquia</span></h3>
+                    <p class="text-gray-400 text-sm mt-2">A ascensão dentro da Tropa do Egito é conquistada através de mérito, presença e lealdade.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Patente 1 -->
+                    <div class="gold-card rounded-2xl p-6 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 px-3 py-1 bg-gold-500/20 border-b border-l border-gold-500/30 rounded-bl-xl text-[10px] font-bold uppercase tracking-widest text-gold-300">Grau I</div>
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 mb-4">
+                            <i data-lucide="crown" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-cinzel text-lg font-bold text-gold-300">Faraó / Liderança</h4>
+                        <p class="text-xs text-gray-400 mt-2 leading-relaxed">Comando supremo da organização. Define diretrizes estratégicas, diplomacia, negócios e decisões finais.</p>
+                    </div>
+
+                    <!-- Patente 2 -->
+                    <div class="gold-card rounded-2xl p-6 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 px-3 py-1 bg-gold-500/15 border-b border-l border-gold-500/25 rounded-bl-xl text-[10px] font-bold uppercase tracking-widest text-gold-300">Grau II</div>
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 mb-4">
+                            <i data-lucide="scale" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-cinzel text-lg font-bold text-gold-300">Vizir / Sub-Liderança</h4>
+                        <p class="text-xs text-gray-400 mt-2 leading-relaxed">Braço direito da liderança. Supervisiona a disciplina interna, gerencia cofres, operações e aplica medidas disciplinares.</p>
+                    </div>
+
+                    <!-- Patente 3 -->
+                    <div class="gold-card rounded-2xl p-6 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 px-3 py-1 bg-gold-500/10 border-b border-l border-gold-500/20 rounded-bl-xl text-[10px] font-bold uppercase tracking-widest text-gold-300">Grau III</div>
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 mb-4">
+                            <i data-lucide="shield" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-cinzel text-lg font-bold text-gold-300">Guardião / Elite</h4>
+                        <p class="text-xs text-gray-400 mt-2 leading-relaxed">Membros veteranos de confiança absoluta. Lideram esquadrões em campo, instruem novos recrutas e protegem os interesses da Tropa.</p>
+                    </div>
+
+                    <!-- Patente 4 -->
+                    <div class="gold-card rounded-2xl p-6 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 px-3 py-1 bg-obsidian-700 border-b border-l border-gold-500/20 rounded-bl-xl text-[10px] font-bold uppercase tracking-widest text-gray-300">Grau IV</div>
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 mb-4">
+                            <i data-lucide="compass" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-cinzel text-lg font-bold text-gold-300">Iniciado / Membro</h4>
+                        <p class="text-xs text-gray-400 mt-2 leading-relaxed">Base operacional em avaliação e crescimento. Executa metas de farm, participa das ações e demonstra compromisso diário.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recrutamento Oficial -->
+            <div class="gold-card rounded-3xl p-7 sm:p-10 relative overflow-hidden reveal">
+                <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-bold uppercase tracking-widest mb-4">
+                            <i data-lucide="user-plus" class="w-3.5 h-3.5"></i>
+                            Processo Seletivo
+                        </div>
+                        <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mb-3">Quer Fazer Parte da <span class="text-gold-400">Tropa do Egito?</span></h3>
+                        <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                            Buscamos jogadores dedicados na <strong class="text-white">Euforia RP</strong> que valorizem o trabalho em equipe, possuam microfone funcional, conheçam as regras da cidade e estejam prontos para honrar nosso regulamento.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+                            <div class="glass-subcard rounded-xl p-3.5">
+                                <span class="font-cinzel font-bold text-gold-400 block mb-1">01. Discord</span>
+                                <span class="text-gray-300">Entre em nosso servidor oficial e leia as instruções.</span>
+                            </div>
+                            <div class="glass-subcard rounded-xl p-3.5">
+                                <span class="font-cinzel font-bold text-gold-400 block mb-1">02. Ticket / Ficha</span>
+                                <span class="text-gray-300">Preencha sua ficha de recrutamento com seu ID da Euforia RP.</span>
+                            </div>
+                            <div class="glass-subcard rounded-xl p-3.5">
+                                <span class="font-cinzel font-bold text-gold-400 block mb-1">03. Entrevista</span>
+                                <span class="text-gray-300">Converse com os recrutadores e inicie sua jornada.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col items-center lg:items-end justify-center">
+                        <div class="w-full max-w-md glass-subcard border-gold-500/35 rounded-2xl p-6 text-center">
+                            <p class="font-cinzel text-sm uppercase tracking-widest text-gold-400 mb-2">Alistamento Imediato</p>
+                            <p class="text-xs text-gray-400 mb-5">Acesse o Discord oficial da Tropa do Egito para abrir seu ticket de recrutamento.</p>
+                            <a href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener noreferrer" class="btn-gold w-full py-3.5 px-6 rounded-xl font-bold text-sm uppercase tracking-wider flex items-center justify-center gap-2 mb-3">
+                                <span>Iniciar Recrutamento</span>
+                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                            </a>
+                            <button onclick="copyToClipboard('https://discord.gg/zw9DCrrSgA', 'Link do Discord copiado!', 'Cole no seu navegador ou aplicativo Discord.')" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold text-gold-300 bg-obsidian-800 hover:bg-obsidian-700 border border-gold-500/25 transition-colors flex items-center justify-center gap-2">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                Copiar Convite: discord.gg/zw9DCrrSgA
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         3. REGULAMENTO OFICIAL (TODAS AS 10 REGRAS)
+    =========================================== -->
+    <section id="regulamento" class="py-24 relative border-t border-gold-500/20 bg-obsidian-950/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Cabeçalho -->
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.3em] text-gold-400 block mb-2">Código Sagrado da Organização</span>
+                <h2 class="font-cinzel text-3xl sm:text-5xl font-bold gold-text-gradient uppercase">Regulamento Oficial</h2>
+                <div class="egypt-divider my-4">
+                    <i data-lucide="scroll-text" class="w-5 h-5 text-gold-400"></i>
+                </div>
+                <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                    O cumprimento integral destas <strong class="text-gold-300">10 diretrizes fundamentais</strong> é obrigatório para todos os integrantes da <strong class="text-white">Tropa do Egito</strong> na Euforia RP.
+                </p>
+            </div>
+
+            <!-- Barra de Filtro Rápido das Regras -->
+            <div class="max-w-xl mx-auto mb-12 reveal">
+                <div class="relative">
+                    <i data-lucide="search" class="w-5 h-5 text-gold-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                    <input 
+                        type="text" 
+                        id="rule-search" 
+                        placeholder="Filtrar regra por palavra-chave (ex: Hierarquia, Recursos, Fidelidade...)" 
+                        class="w-full bg-obsidian-800/90 border border-gold-500/35 focus:border-gold-400 rounded-2xl pl-12 pr-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-gold-500/20 transition-all"
+                    >
+                </div>
+            </div>
+
+            <!-- Grid das 10 Regras Completas -->
+            <div id="rules-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- REGRA 01: RESPEITO -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="respeito" data-content="todos os membros devem manter respeito mutuo dentro e fora da organizacao ofensas discriminacao ou atitudes toxicas nao serao toleradas">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                01
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Respeito</h3>
+                        </div>
+                        <i data-lucide="heart-handshake" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Todos os membros devem manter respeito mútuo dentro e fora da organização. Ofensas, discriminação ou atitudes tóxicas não serão toleradas.
+                    </p>
+                </article>
+
+                <!-- REGRA 02: HIERARQUIA -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="hierarquia" data-content="a hierarquia da tropa deve ser respeitada em todas as situacoes ordens e orientacoes de lideres e superiores devem ser seguidas">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                02
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Hierarquia</h3>
+                        </div>
+                        <i data-lucide="crown" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        A hierarquia da tropa deve ser respeitada em todas as situações. Ordens e orientações de líderes e superiores devem ser seguidas.
+                    </p>
+                </article>
+
+                <!-- REGRA 03: COMUNICAÇÃO -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="comunicacao" data-content="durante acoes e operacoes a comunicacao deve ser clara e objetiva evitando conversas paralelas no radio">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                03
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Comunicação</h3>
+                        </div>
+                        <i data-lucide="radio" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Durante ações e operações, a comunicação deve ser clara e objetiva, evitando conversas paralelas no rádio.
+                    </p>
+                </article>
+
+                <!-- REGRA 04: ATIVIDADE -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="atividade" data-content="membros devem manter frequencia na cidade e participar das atividades da organizacao caso precise se ausentar e necessario avisar a lideranca">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                04
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Atividade</h3>
+                        </div>
+                        <i data-lucide="clock" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Membros devem manter frequência na cidade e participar das atividades da organização. Caso precise se ausentar, é necessário avisar a liderança.
+                    </p>
+                </article>
+
+                <!-- REGRA 05: RECURSOS -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="recursos" data-content="todos os itens materiais dinheiro e armamentos pertencentes a organizacao devem ser utilizados com responsabilidade o desvio de recursos resultara em punicao grave">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                05
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Recursos</h3>
+                        </div>
+                        <i data-lucide="vault" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Todos os itens, materiais, dinheiro e armamentos pertencentes à organização devem ser utilizados com responsabilidade. O desvio de recursos resultará em punição grave.
+                    </p>
+                </article>
+
+                <!-- REGRA 06: NEGÓCIOS -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="negocios" data-content="nenhum membro pode fechar acordos vendas ou parcerias em nome da organizacao sem autorizacao da lideranca">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                06
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Negócios</h3>
+                        </div>
+                        <i data-lucide="briefcase" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Nenhum membro pode fechar acordos, vendas ou parcerias em nome da organização sem autorização da liderança.
+                    </p>
+                </article>
+
+                <!-- REGRA 07: FIDELIDADE -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="fidelidade" data-content="informacoes internas estrategias e movimentacoes da tropa sao confidenciais vazar informacoes para outras organizacoes resultara em expulsao imediata">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                07
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Fidelidade</h3>
+                        </div>
+                        <i data-lucide="eye-off" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Informações internas, estratégias e movimentações da tropa são confidenciais. Vazar informações para outras organizações resultará em expulsão imediata.
+                    </p>
+                </article>
+
+                <!-- REGRA 08: CONDUTA -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="conduta" data-content="todos os membros devem respeitar as regras da cidade euforia rp evitando qualquer atitude que possa prejudicar a imagem da organizacao">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                08
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Conduta</h3>
+                        </div>
+                        <i data-lucide="shield-alert" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Todos os membros devem respeitar as regras da cidade Euforia RP, evitando qualquer atitude que possa prejudicar a imagem da organização.
+                    </p>
+                </article>
+
+                <!-- REGRA 09: CARGOS -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="cargos" data-content="cada membro possui funcoes especificas dentro da organizacao e deve cumprir suas responsabilidades com comprometimento">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                09
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Cargos</h3>
+                        </div>
+                        <i data-lucide="award" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Cada membro possui funções específicas dentro da organização e deve cumprir suas responsabilidades com comprometimento.
+                    </p>
+                </article>
+
+                <!-- REGRA 10: MEDIDAS DISCIPLINARES -->
+                <article class="rule-card gold-card rounded-2xl p-6 sm:p-7 reveal" data-title="medidas disciplinares" data-content="o descumprimento das regras podera resultar em advertencia suspensao rebaixamento ou expulsao definitiva da organizacao">
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 font-cinzel font-bold text-base shrink-0">
+                                10
+                            </div>
+                            <h3 class="font-cinzel text-xl font-bold text-gold-300 uppercase tracking-wide">Medidas Disciplinares</h3>
+                        </div>
+                        <i data-lucide="gavel" class="w-5 h-5 text-gold-500/70 shrink-0"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        O descumprimento das regras poderá resultar em advertência, suspensão, rebaixamento ou expulsão definitiva da organização.
+                    </p>
+                </article>
+
+            </div>
+
+            <!-- Mensagem caso a busca não encontre regras -->
+            <div id="no-rules-msg" class="hidden text-center py-12">
+                <p class="text-gray-400 font-cinzel text-lg">Nenhuma regra encontrada com esse termo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4. INFLUENCIADOR OFICIAL (TLZ / TLZIN)
+    =========================================== -->
+    <section id="influenciador" class="py-24 relative border-t border-gold-500/20 bg-obsidian-950/25">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.3em] text-gold-400 block mb-2">Criador de Conteúdo & Embaixador</span>
+                <h2 class="font-cinzel text-3xl sm:text-5xl font-bold gold-text-gradient uppercase">Influenciador Oficial</h2>
+                <div class="egypt-divider my-4">
+                    <i data-lucide="youtube" class="w-5 h-5 text-gold-400"></i>
+                </div>
+            </div>
+
+            <!-- Cartão Premium do Influenciador -->
+            <div class="gold-card rounded-3xl p-7 sm:p-10 lg:p-12 relative overflow-hidden reveal">
+                <!-- Brilho de fundo -->
+                <div class="absolute top-0 right-0 w-96 h-96 bg-gold-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
+                    <!-- Avatar / Emblema do Influenciador -->
+                    <div class="lg:col-span-4 flex flex-col items-center">
+                        <div class="relative w-44 h-44 sm:w-52 sm:h-52 rounded-3xl p-1.5 bg-gradient-to-br from-gold-300 via-gold-500 to-obsidian-800 shadow-[0_0_40px_rgba(212,175,55,0.25)]">
+                            <div class="w-full h-full rounded-[20px] bg-obsidian-950 flex flex-col items-center justify-center relative overflow-hidden">
+                                <!-- Fundo geométrico -->
+                                <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,#D4AF37_0%,transparent_70%)]"></div>
+                                <!-- Ícone / Monograma Tlz -->
+                                <span class="font-cinzel font-black text-5xl sm:text-6xl gold-text-gradient tracking-wider">TLZ</span>
+                                <span class="mt-2 px-3 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/40 text-[10px] font-bold uppercase tracking-widest text-gold-300">
+                                    ID: 23381
+                                </span>
+                            </div>
+                        </div>
+                        <div class="mt-4 inline-flex items-center gap-2 text-xs text-gold-400 font-semibold uppercase tracking-widest">
+                            <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                            Parceiro Oficial Euforia RP
+                        </div>
+                    </div>
+
+                    <!-- Informações Detalhadas do Influenciador -->
+                    <div class="lg:col-span-8 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-500/35 text-gold-300 text-xs font-bold uppercase tracking-widest mb-4">
+                            <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                            Representante Oficial da Tropa do Egito
+                        </div>
+
+                        <h3 class="font-cinzel text-3xl sm:text-4xl font-bold text-white mb-2">
+                            Tlz <span class="text-gold-400 font-normal text-xl sm:text-2xl">(@tlzin5773)</span>
+                        </h3>
+                        <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                            Acompanhe as operações, o dia a dia na <strong class="text-white">Euforia RP</strong>, ações táticas e os bastidores da <strong class="text-gold-300">Tropa do Egito</strong> diretamente no canal oficial do nosso influenciador.
+                        </p>
+
+                        <!-- Ficha Técnica (Nome, ID, Canal) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-7">
+                            <div class="glass-subcard rounded-2xl p-4">
+                                <span class="text-[11px] uppercase tracking-widest text-gray-300 block">Nome</span>
+                                <span class="font-cinzel font-bold text-lg text-gold-300 mt-0.5 block">Tlz</span>
+                            </div>
+                            <div class="glass-subcard rounded-2xl p-4 flex items-center justify-between sm:block">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-widest text-gray-300 block">ID na Cidade</span>
+                                    <span class="font-cinzel font-bold text-lg text-white mt-0.5 block">23381</span>
+                                </div>
+                                <button onclick="copyToClipboard('23381', 'ID 23381 copiado!', 'ID do influenciador Tlz copiado para a área de transferência.')" title="Copiar ID 23381" class="sm:mt-2 inline-flex items-center gap-1.5 text-xs text-gold-400 hover:text-gold-300 transition-colors">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    <span>Copiar ID</span>
+                                </button>
+                            </div>
+                            <div class="glass-subcard rounded-2xl p-4">
+                                <span class="text-[11px] uppercase tracking-widest text-gray-300 block">Canal Oficial</span>
+                                <span class="font-cinzel font-bold text-lg text-gold-300 mt-0.5 block">Tlzin</span>
+                            </div>
+                        </div>
+
+                        <!-- Botões de Ação YouTube -->
+                        <div class="flex flex-col sm:flex-row items-center gap-4">
+                            <a href="https://www.youtube.com/@tlzin5773" target="_blank" rel="noopener noreferrer" class="btn-gold w-full sm:w-auto px-7 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider flex items-center justify-center gap-2.5">
+                                <i data-lucide="play-circle" class="w-5 h-5"></i>
+                                Acessar Canal Tlzin no YouTube
+                            </a>
+                            <button onclick="copyToClipboard('https://www.youtube.com/@tlzin5773', 'Link do canal copiado!', 'youtube.com/@tlzin5773 copiado com sucesso.')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl font-semibold text-xs sm:text-sm text-gold-300 bg-obsidian-800 hover:bg-obsidian-700 border border-gold-500/30 transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="share-2" class="w-4 h-4"></i>
+                                Compartilhar Canal
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         BANNER FINAL DE CONVOCAÇÃO (DISCORD)
+    =========================================== -->
+    <section class="py-20 relative overflow-hidden border-t border-gold-500/20 bg-obsidian-950/20">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-gold-900/10 to-obsidian-950/60 pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10 reveal">
+            <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400">
+                <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 26C15 16 26 14 36 16C45 18 53 23 58 27" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M12 31C20 23 33 22 44 29C35 37 21 37 12 31Z" stroke="currentColor" stroke-width="3" fill="rgba(212,175,55,0.2)"/>
+                    <circle cx="28" cy="30" r="4.5" fill="currentColor"/>
+                    <path d="M29 35V46C29 50 25 53 21 51C18 49.5 18 45 21 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M35 34L45 45L54 42" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <h2 class="font-cinzel text-3xl sm:text-5xl font-bold text-white uppercase mb-4">
+                Junte-se ao Império da <span class="gold-text-gradient">Tropa do Egito</span>
+            </h2>
+            <p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed">
+                Conecte-se com a liderança, acompanhe avisos da <strong class="text-white">Euforia RP</strong> e participe da nossa comunidade oficial no Discord.
+            </p>
+            <a href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener noreferrer" class="btn-gold inline-flex items-center gap-3 px-9 py-4 rounded-xl font-extrabold text-sm sm:text-base uppercase tracking-wider">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                Entrar no Discord: discord.gg/zw9DCrrSgA
+            </a>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         RODAPÉ INSTITUCIONAL
+    =========================================== -->
+    <footer class="bg-obsidian-950/75 backdrop-blur-md border-t border-gold-500/20 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <span class="font-cinzel font-bold text-lg gold-text-gradient">TROPA DO EGITO</span>
+                    <span class="text-gold-500/40">|</span>
+                    <span class="text-xs uppercase tracking-widest text-gray-400">Euforia RP</span>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-gray-400">
+                    <a href="#inicio" class="hover:text-gold-400 transition-colors">Início</a>
+                    <a href="#organizacao" class="hover:text-gold-400 transition-colors">A Organização</a>
+                    <a href="#regulamento" class="hover:text-gold-400 transition-colors">Regulamento</a>
+                    <a href="#influenciador" class="hover:text-gold-400 transition-colors">Influenciador (Tlz)</a>
+                    <a href="https://discord.gg/zw9DCrrSgA" target="_blank" rel="noopener noreferrer" class="text-gold-400 hover:text-gold-300 font-semibold transition-colors">Discord Oficial</a>
+                </div>
+
+                <p class="text-xs text-gray-500 text-center md:text-right">
+                    &copy; 2026 Tropa do Egito — Euforia RP. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         SCRIPTS INTERATIVOS & ANIMAÇÕES
+    =========================================== -->
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // 0. Personalizador de Imagem de Fundo (URL, Upload Local e Opacidade)
+        const toggleBgBtn = document.getElementById('toggle-bg-panel');
+        const closeBgBtn = document.getElementById('close-bg-panel');
+        const bgPanel = document.getElementById('bg-customizer-panel');
+        const bgUrlInput = document.getElementById('bg-url-input');
+        const applyBgUrlBtn = document.getElementById('apply-bg-url');
+        const bgFileInput = document.getElementById('bg-file-input');
+        const bgOpacitySlider = document.getElementById('bg-opacity-slider');
+        const overlayPercentLabel = document.getElementById('overlay-percent-label');
+
+        toggleBgBtn.addEventListener('click', () => {
+            bgPanel.classList.toggle('hidden');
+        });
+
+        closeBgBtn.addEventListener('click', () => {
+            bgPanel.classList.add('hidden');
+        });
+
+        function setBackgroundImage(url) {
+            document.documentElement.style.setProperty('--bg-image', `url('${url}')`);
+            try {
+                localStorage.setItem('tropa_egito_bg', url);
+            } catch (e) {}
+        }
+
+        applyBgUrlBtn.addEventListener('click', () => {
+            const url = bgUrlInput.value.trim();
+            if (url) {
+                setBackgroundImage(url);
+                showToast('Fundo atualizado!', 'A nova imagem de fundo foi aplicada.');
+            }
+        });
+
+        bgFileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (event) => {
+                setBackgroundImage(event.target.result);
+                showToast('Imagem carregada!', 'Seu plano de fundo personalizado está ativo.');
+            };
+            reader.readAsDataURL(file);
+        });
+
+        bgOpacitySlider.addEventListener('input', (e) => {
+            const val = parseInt(e.target.value, 10);
+            const opacity = (val / 100).toFixed(2);
+            document.documentElement.style.setProperty('--bg-overlay-opacity', opacity);
+            overlayPercentLabel.textContent = `${100 - val}% visível`;
+        });
+
+        // Restaurar imagem salva anteriormente, se houver
+        try {
+            const savedBg = localStorage.getItem('tropa_egito_bg');
+            if (savedBg) {
+                document.documentElement.style.setProperty('--bg-image', `url('${savedBg}')`);
+            }
+        } catch (e) {}
+
+        // 1. Menu Mobile Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Sistema de Notificação Toast + Cópia Segura para Área de Transferência
+        let toastTimeout;
+        function showToast(title, desc) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-desc').textContent = desc;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3200);
+        }
+
+        function copyToClipboard(text, title, desc) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(title, desc);
+            } catch (err) {
+                showToast('Atenção', 'Não foi possível copiar automaticamente.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // 3. Filtro Instantâneo das 10 Regras do Regulamento
+        const searchInput = document.getElementById('rule-search');
+        const ruleCards = document.querySelectorAll('.rule-card');
+        const noRulesMsg = document.getElementById('no-rules-msg');
+
+        function normalizeText(str) {
+            return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        }
+
+        searchInput.addEventListener('input', (e) => {
+            const query = normalizeText(e.target.value.trim());
+            let visibleCount = 0;
+
+            ruleCards.forEach(card => {
+                const title = card.getAttribute('data-title');
+                const content = card.getAttribute('data-content');
+                if (title.includes(query) || content.includes(query)) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            if (visibleCount === 0) {
+                noRulesMsg.classList.remove('hidden');
+            } else {
+                noRulesMsg.classList.add('hidden');
+            }
+        });
+
+        // 4. Animação de Revelação Suave ao Rolar (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // 5. Efeito Visual de Partículas de Areia Dourada no Banner Principal
+        const canvas = document.getElementById('gold-dust-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+        }
+
+        class GoldParticle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2.2 + 0.5;
+                this.speedY = -(Math.random() * 0.45 + 0.15);
+                this.speedX = (Math.random() - 0.5) * 0.35;
+                this.alpha = Math.random() * 0.65 + 0.15;
+            }
+            update() {
+                this.y += this.speedY;
+                this.x += this.speedX;
+                if (this.y < 0 || this.x < 0 || this.x > canvas.width) {
+                    this.reset();
+                    this.y = canvas.height;
+                }
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(243, 208, 107, ${this.alpha})`;
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            resizeCanvas();
+            particles = [];
+            const count = window.innerWidth < 640 ? 35 : 70;
+            for (let i = 0; i < count; i++) {
+                particles.push(new GoldParticle());
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+        });
+
+        window.onload = function () {
+            initParticles();
+            animateParticles();
+        };
+    </script>
+</body>
+</html>
